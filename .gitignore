@@ -1,0 +1,6 @@
+# Build output
+*.o
+program
+
+# Editor settings
+.vscode/
